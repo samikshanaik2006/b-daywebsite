@@ -1,0 +1,30 @@
+body {
+  background-color: pink;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding-top: 50px;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  margin: auto;
+  width: 60%;
+  border-radius: 20px;
+  box-shadow: 0 0 10px gray;
+}
+
+.cake {
+  width: 200px;
+  margin-top: 20px;
+}
+
+button {
+  background-color: #ff4081;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
